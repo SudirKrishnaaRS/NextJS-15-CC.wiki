@@ -51,7 +51,18 @@
 
 ![image](https://github.com/user-attachments/assets/14c2ab14-bf01-431f-a4af-fe5157795c85)
 
-**Route** : ``
+**Route** : 
 
+`/register`
 
+![image](https://github.com/user-attachments/assets/cbfc5da1-5537-4804-80d5-a972258874b5)
 
+`/login`
+
+![image](https://github.com/user-attachments/assets/b325a574-e92d-4c0e-bdc5-6a286957cb29)
+
+`/forgot-password`
+
+![image](https://github.com/user-attachments/assets/87b00b70-6bb4-40b7-8849-d10e3f225452)
+
+> NOTE: auth will not be part of the route as this helps in codebase maintenance to categorise/Group related Routes

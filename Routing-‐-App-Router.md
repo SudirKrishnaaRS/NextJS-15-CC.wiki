@@ -23,6 +23,8 @@
 
 ## Dynamic Route
 
+> ### Symbol: `[  ]`
+
 **Folder Structure** : `App -> products (Folder) -> [id] (Folder) -> page.tsx (file)`
 
 ![image](https://github.com/user-attachments/assets/eef5cd28-1ace-4931-8e0b-9ded18db3bb3)
@@ -34,3 +36,22 @@
 **Accessing the URL params from a dynamic route** : 
 
 ![image](https://github.com/user-attachments/assets/c7d780d9-6e10-47a6-8015-51f5679dd921)
+
+## Categorise/Group related Routes (without affecting routing functionality)
+
+> ### Symbol: `(  )`
+
+**Folder Structure** : `App -> (auth) (Folder)`
+
+ `-> login (Folder) -> page.tsx (file)`
+                                             
+ `-> register (Folder) -> page.tsx (file)`
+
+ `-> forgot-password (Folder) -> page.tsx (file)`
+
+![image](https://github.com/user-attachments/assets/14c2ab14-bf01-431f-a4af-fe5157795c85)
+
+**Route** : ``
+
+
+

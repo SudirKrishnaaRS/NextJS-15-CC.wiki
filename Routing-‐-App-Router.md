@@ -31,3 +31,6 @@
 
 ![image](https://github.com/user-attachments/assets/03f0ee2d-ee9b-42a9-9bde-673f16a76a4c)
 
+**Accessing the URL params from a dynamic route** : 
+
+![image](https://github.com/user-attachments/assets/c7d780d9-6e10-47a6-8015-51f5679dd921)

@@ -1,1 +1,33 @@
 ![image](https://github.com/user-attachments/assets/ad0ce8cf-4edc-4918-8ea7-3fe7edbbef59)
+
+## Basic Route
+
+**Folder Structure** : `App -> about (Folder) -> page.tsx (file)`
+
+![image](https://github.com/user-attachments/assets/090c5b76-54cd-4da4-b37f-aef13c270863)
+
+**Route** : `/about`
+
+![image](https://github.com/user-attachments/assets/42150d98-c79d-4e24-8010-91cdb3c15802)
+
+
+## Nested Route
+
+**Folder Structure** : `App -> blog (Folder) -> first-post (Folder) -> page.tsx (file)`
+
+![image](https://github.com/user-attachments/assets/ff10cf36-508b-4dfb-a3be-aeaa3347fb58)
+
+**Route** : `/blog/first-post`
+
+![image](https://github.com/user-attachments/assets/a415241d-c055-4617-9e3d-b20253554e14)
+
+## Dynamic Route
+
+**Folder Structure** : `App -> products (Folder) -> [id] (Folder) -> page.tsx (file)`
+
+![image](https://github.com/user-attachments/assets/eef5cd28-1ace-4931-8e0b-9ded18db3bb3)
+
+**Route** : `/products/macbook`
+
+![image](https://github.com/user-attachments/assets/03f0ee2d-ee9b-42a9-9bde-673f16a76a4c)
+

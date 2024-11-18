@@ -80,7 +80,7 @@
 
 > NOTE: auth will not be part of the route as this helps in codebase maintenance to categorise/Group related Routes
 
-## `<Link>` - Programaticaly handle route 
+## `<Link>` 
 
 ![image](https://github.com/user-attachments/assets/4e7eaa6f-eca9-4dd4-942e-477ec765d2ed)
 
@@ -90,3 +90,16 @@
 
 The below example shows how to apply active styles based on the current URL pathname using **Tailwind CSS**
 ![image](https://github.com/user-attachments/assets/99e0e84f-a640-4ffb-8ac7-3af85fb3b13e)
+
+## `useRouter()` hook - Programaticaly handle route 
+
+![image](https://github.com/user-attachments/assets/f31b744b-0039-4b4e-9ed6-5ada9808f43d)
+
+![image](https://github.com/user-attachments/assets/4e0856b6-7157-4c96-b60d-2bae5bda98fd)
+
+On click of `Go Home` button navigates to the home page
+
+![image](https://github.com/user-attachments/assets/f01edd91-0ae0-4765-99bd-85205d4f1548)
+
+
+

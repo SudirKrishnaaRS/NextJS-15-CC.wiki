@@ -74,3 +74,28 @@ Same file as above
 
 
 ***
+
+## PATCH ->  editUserbyId
+
+**Folder Structure:**
+Same file as above
+
+![image](https://github.com/user-attachments/assets/7cadef1d-1982-48bb-9e8b-7b145b1efdd6)
+
+
+**Code:**
+
+![image](https://github.com/user-attachments/assets/f9ac42e4-9488-4f46-9291-ab6dc7dba33d)
+
+
+**Thunder Client Output:**
+
+![image](https://github.com/user-attachments/assets/4d438eb7-3940-4101-b46c-b84ec28fb962)
+
+**Checking if it reflects in the `users` array by hitting the GET**
+
+![image](https://github.com/user-attachments/assets/24fd2aab-d666-4acb-b5f3-67f11f263412)
+
+
+
+

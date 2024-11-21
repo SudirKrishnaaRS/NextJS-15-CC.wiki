@@ -7,7 +7,7 @@
 
 **Code:** 
 
-![image](https://github.com/user-attachments/assets/0f2d4cb3-0c1b-474b-91de-3c69094349c5)
+![image](https://github.com/user-attachments/assets/aa0b087a-fdef-4daf-9bd4-7c2906301af9)
 
 
 **Output:**

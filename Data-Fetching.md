@@ -75,4 +75,8 @@
 
 # Which is Good for Data Fetching - Client or Server Components?
 
+### Server Component Advantages and UseCase
 ![image](https://github.com/user-attachments/assets/0ce3a6bd-40ca-42d3-9d95-f5f2513cad9b)
+
+### Client Component UseCase
+![image](https://github.com/user-attachments/assets/18e097c3-4142-4a9d-afb2-39bb838d1c9d)

@@ -69,3 +69,10 @@
 
 ![image](https://github.com/user-attachments/assets/2b845254-755a-455b-b5b8-34d13a64dc6e)
 
+
+***
+
+
+# Which is Good for Data Fetching - Client or Server Components?
+
+![image](https://github.com/user-attachments/assets/0ce3a6bd-40ca-42d3-9d95-f5f2513cad9b)
